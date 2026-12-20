@@ -9,15 +9,20 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
       - name: Verify and attach maps
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          sha256sum --check SHA256SUMS
+          mkdir maps
           for city in gd po sz; do
-            gh release create "map-$city-1" "maps/$city.livi" --target $(git rev-parse HEAD^) --latest=false --title "Livi · $city · v1" --notes "Улицы, дорожки и адреса. © OpenStreetMap contributors · https://www.openstreetmap.org/copyright · ODbL 1.0"
+            curl -fsSL --retry 2 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/79bc0118b1f31c8f0207863120172cf94bf7074469fe1446d9244213825e94c8/maps/$city.livi" -o "maps/$city.livi"
+          done
+          sha256sum --check <<'SUMS'
+          638a76d81f6cdc4e83be94bfc6def73477ad8fdabf952d8dd3aee5ef60a8ee4b  maps/gd.livi
+          28a6301e1b3a9653fb9214995392caec710131127a5564d5766324941ee8778f  maps/po.livi
+          6b26b0a21046b7ceab7d10ba84ebfd710b29171fe25e8a8a7ee597a849f7f2c4  maps/sz.livi
+          SUMS
+          for city in gd po sz; do
+            gh release create "map-$city-1" "maps/$city.livi" --target 79bc0118b1f31c8f0207863120172cf94bf7074469fe1446d9244213825e94c8 --latest=false --title "Livi · $city · v1" --notes "Улицы, дорожки и адреса. © OpenStreetMap contributors · https://www.openstreetmap.org/copyright · ODbL 1.0"
           done
