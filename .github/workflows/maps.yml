@@ -1,0 +1,23 @@
+name: Publish verified city maps
+on:
+  push:
+    branches: [publish-maps-v1]
+    paths: ['.github/workflows/maps.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and attach maps
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          sha256sum --check SHA256SUMS
+          for city in gd po sz; do
+            gh release create "map-$city-1" "maps/$city.livi" --target $(git rev-parse HEAD^) --latest=false --title "Livi · $city · v1" --notes "Улицы, дорожки и адреса. © OpenStreetMap contributors · https://www.openstreetmap.org/copyright · ODbL 1.0"
+          done
