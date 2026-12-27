@@ -1,13 +1,13 @@
 {
-  "versionCode": 89,
-  "versionName": "1.88",
-  "changes": "Карта, которую вы сдвинули или повернули, больше не возвращается сама: ни через несколько секунд, ни при ходьбе, ни после закрытия карточки транспорта. Кнопка «Моё местоположение» сразу возвращает карту к вашей отметке и включает направление по ходу движения.",
+  "versionCode": 90,
+  "versionName": "1.89",
+  "changes": "Номер линии везде стоит на силуэте транспорта в цвете его вида: синий автобус, фиолетовый трамвай, зелёный троллейбус, оранжевый поезд. Карта больше не тормозит, когда видны сразу все машины. Во время сопровождения карту теперь можно сдвинуть, она остаётся на месте, пока вы не нажмёте «Моё местоположение». Поездка проверена с имитацией GPS. Значок в плавающем окне на телефоне пока не проверен.",
   "translations": {
-    "en": "A map you moved or turned no longer returns by itself: not after a few seconds, not while you walk, and not after you close a vehicle card. The “My location” button brings the map back to your position at once and turns it in the direction of travel.",
-    "pl": "Mapa, którą przesuniesz lub obrócisz, nie wraca już sama: ani po kilku sekundach, ani podczas chodzenia, ani po zamknięciu karty pojazdu. Przycisk „Moja lokalizacja” od razu przywraca mapę do Twojej pozycji i ustawia ją zgodnie z kierunkiem ruchu.",
-    "uk": "Карта, яку ви зсунули або повернули, більше не повертається сама: ні через кілька секунд, ні під час ходьби, ні після закриття картки транспорту. Кнопка «Моє місцезнаходження» одразу повертає карту до вашої позначки й вмикає напрямок за рухом."
+    "en": "Line numbers now stand on a vehicle silhouette in the colour of its kind everywhere: blue bus, purple tram, green trolleybus, orange train. The map no longer stutters when all vehicles are visible. You can move the map during a guided trip, and it stays there until you tap “My location”. Guidance was tested with simulated GPS. The badge in the floating window has not been checked on a phone yet.",
+    "pl": "Numer linii jest teraz wszędzie na sylwetce pojazdu w kolorze jego rodzaju: niebieski autobus, fioletowy tramwaj, zielony trolejbus, pomarańczowy pociąg. Mapa nie zacina się już, gdy widać wszystkie pojazdy. Podczas prowadzenia można przesunąć mapę i zostanie na miejscu, dopóki nie dotkniesz „Moja lokalizacja”. Prowadzenie sprawdzono z symulowanym GPS. Oznaczenia w pływającym oknie nie sprawdzono jeszcze na telefonie.",
+    "uk": "Номер лінії тепер усюди стоїть на силуеті транспорту в кольорі його виду: синій автобус, фіолетовий трамвай, зелений тролейбус, помаранчевий потяг. Карта більше не гальмує, коли видно одразу всі машини. Під час супроводу карту можна зсунути, і вона залишиться на місці, доки ви не натиснете «Моє місцезнаходження». Поїздку перевірено з імітацією GPS. Значок у плаваючому вікні на телефоні ще не перевірено."
   },
-  "size": 24488393,
-  "sha256": "a45af930cfa4349aa8903bb4b324116d1668955ba63a85624b6f46bb3c005406",
-  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.88/Livi.apk"
+  "size": 24496648,
+  "sha256": "9b44197f96ccfb5bc01ad6bc3e8a2f083b75e2302e1062e91bea38c4840631fc",
+  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.89/Livi.apk"
 }
