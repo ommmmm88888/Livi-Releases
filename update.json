@@ -1,13 +1,13 @@
 {
-  "versionCode": 88,
-  "versionName": "1.87",
-  "changes": "Можно включить несколько видов транспорта сразу. В карточке машины видно, успеваете ли вы: время зелёное, если да, и красное мигающее, если нет. Там же можно выбрать другой рейс и другую остановку. Пока открыт маршрут машины, карта не поворачивается и не возвращается сама. Карта меньше качается при ходьбе. В значках линий появились картинки транспорта, сердечко избранного стало золотым, города Trójmiasto в списке стоят одной строкой. Сглаживание при ходьбе проверено на модели и на столе, настоящей прогулкой пока не проверено.",
+  "versionCode": 89,
+  "versionName": "1.88",
+  "changes": "Карта, которую вы сдвинули или повернули, больше не возвращается сама: ни через несколько секунд, ни при ходьбе, ни после закрытия карточки транспорта. Кнопка «Моё местоположение» сразу возвращает карту к вашей отметке и включает направление по ходу движения.",
   "translations": {
-    "en": "Several kinds of transport can be shown at once. The vehicle card tells you whether you can make it: the time is green if you can, and red and blinking if you cannot. You can also pick another departure or another stop there. While a vehicle's route is open, the map no longer turns or returns by itself. The map sways less while you walk. Line badges now show the kind of transport, the favourites heart is gold, and the Trójmiasto cities fit on one line in the list. The steadier map has been tested on a model and on a desk, not yet on a real walk.",
-    "pl": "Można włączyć kilka rodzajów transportu naraz. Karta pojazdu pokazuje, czy zdążysz: czas jest zielony, jeśli tak, a czerwony i migający, jeśli nie. Można tam też wybrać inny odjazd i inny przystanek. Gdy trasa pojazdu jest otwarta, mapa nie obraca się i nie wraca sama. Mapa mniej się kołysze podczas chodzenia. Oznaczenia linii pokazują rodzaj transportu, serce ulubionych jest złote, a miasta Trójmiasta mieszczą się na liście w jednym wierszu. Stabilniejszą mapę sprawdzono na modelu i na biurku, jeszcze nie podczas prawdziwego spaceru.",
-    "uk": "Можна ввімкнути кілька видів транспорту одразу. У картці машини видно, чи ви встигаєте: час зелений, якщо так, і червоний та блимає, якщо ні. Там само можна вибрати інший рейс та іншу зупинку. Поки відкрито маршрут машини, карта не повертається сама. Карта менше хитається під час ходьби. На значках ліній з’явилися зображення транспорту, серце обраного стало золотим, міста Trójmiasto у списку стоять в один рядок. Згладжування під час ходьби перевірено на моделі та на столі, справжньою прогулянкою ще не перевірено."
+    "en": "A map you moved or turned no longer returns by itself: not after a few seconds, not while you walk, and not after you close a vehicle card. The “My location” button brings the map back to your position at once and turns it in the direction of travel.",
+    "pl": "Mapa, którą przesuniesz lub obrócisz, nie wraca już sama: ani po kilku sekundach, ani podczas chodzenia, ani po zamknięciu karty pojazdu. Przycisk „Moja lokalizacja” od razu przywraca mapę do Twojej pozycji i ustawia ją zgodnie z kierunkiem ruchu.",
+    "uk": "Карта, яку ви зсунули або повернули, більше не повертається сама: ні через кілька секунд, ні під час ходьби, ні після закриття картки транспорту. Кнопка «Моє місцезнаходження» одразу повертає карту до вашої позначки й вмикає напрямок за рухом."
   },
   "size": 24488393,
-  "sha256": "7550515b7915935408c9823a061df33c2aad1dc7e46b5554cd7078c0a27420d1",
-  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.87/Livi.apk"
+  "sha256": "a45af930cfa4349aa8903bb4b324116d1668955ba63a85624b6f46bb3c005406",
+  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.88/Livi.apk"
 }
