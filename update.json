@@ -1,8 +1,13 @@
 {
-  "versionCode": 86,
-  "versionName": "1.85",
-  "changes": "Добавлена Гдыня: автобусы и троллейбусы ZKM, остановки, расписание, маршруты и поиск адресов. Транспорт в Гдыне и Познани загружается и на телефонах без корневого сертификата Certum, например с Android 11. С версии 1.68 также появились масштаб и поворот карты одним пальцем у краёв экрана, настройки ориентации карты, недавние отправления и режим «Я в салоне» без построенного маршрута. Сопровождение поездки в Гдыне на телефоне пока не проверено.",
-  "size": 24451406,
-  "sha256": "b53843f5a56bf6fc9d1c81e989aaaf9c7e671381963c6839c3e0162ccfb009bb",
-  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.85/Livi.apk"
+  "versionCode": 87,
+  "versionName": "1.86",
+  "changes": "Гданьск, Сопот и Гдыня теперь один пункт Trójmiasto: маршруты с пересадками строятся через все три города. Троллейбусы и поезда показаны отдельно: SKM, Polregio (в том числе S2 через аэропорт) и PKP Intercity. Поезда идут по расписанию, без положения на карте и опозданий. Интерфейс и уведомления на английском, польском, русском и украинском, язык выбирается в настройках. Избранное и адреса прежней Гдыни переносятся автоматически. Работа без сети и сопровождение настоящей поездки на поезде пока не проверены.",
+  "translations": {
+    "en": "Gdańsk, Sopot and Gdynia are now one area, Trójmiasto, with routes and changes across all three cities. Trolleybuses and trains have their own buttons: SKM, Polregio (including S2 through the airport) and PKP Intercity. Trains follow the timetable, without live positions or delays. The interface and notifications are available in English, Polish, Russian and Ukrainian; choose the language in settings. Favourites and addresses saved for Gdynia are carried over. Offline use and guidance on a real train trip have not been tested yet.",
+    "pl": "Gdańsk, Sopot i Gdynia to teraz jeden obszar Trójmiasto, a trasy z przesiadkami obejmują wszystkie trzy miasta. Trolejbusy i pociągi mają osobne przyciski: SKM, Polregio (w tym S2 przez lotnisko) i PKP Intercity. Pociągi są pokazywane według rozkładu, bez położenia na mapie i opóźnień. Interfejs i powiadomienia są dostępne po angielsku, polsku, rosyjsku i ukraińsku, a język można wybrać w ustawieniach. Ulubione i adresy zapisane dla Gdyni zostaną przeniesione. Działanie bez sieci i prowadzenie podczas prawdziwej podróży pociągiem nie zostały jeszcze sprawdzone.",
+    "uk": "Гданськ, Сопот і Гдиня тепер один пункт Trójmiasto: маршрути з пересадками будуються через усі три міста. Тролейбуси й потяги показано окремо: SKM, Polregio (зокрема S2 через аеропорт) і PKP Intercity. Потяги йдуть за розкладом, без положення на карті та запізнень. Інтерфейс і сповіщення доступні англійською, польською, російською та українською, мову можна вибрати в налаштуваннях. Обране й адреси колишньої Гдині переносяться автоматично. Роботу без мережі та супровід справжньої поїздки потягом ще не перевірено."
+  },
+  "size": 24484297,
+  "sha256": "ebdf19e0d8275114a0bb9605e6e172c3c441ccdd44fd775d193ef8d42cf741c9",
+  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.86/Livi.apk"
 }
