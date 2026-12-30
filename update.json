@@ -1,13 +1,13 @@
 {
-  "versionCode": 92,
-  "versionName": "1.91",
-  "changes": "Пока открыт список «Ближайшие остановки», его остановки видны на карте: они залиты розовым, и карта показывает их все вокруг вас. Когда список закрыт, метки снова обычные.",
+  "versionCode": 93,
+  "versionName": "1.92",
+  "changes": "Список пунктов поездки виден целиком при любом их числе. Вместо «Моё местоположение» в нём стоит значок и название избранного места, если вы рядом с ним, или ближайший адрес. Ваше место на карте теперь показывает стрелка без круга: зелёная, если вы идёте или едете к цели, красная, если не туда, чёрная, если вы стоите или сопровождения нет. Цвет стрелки в настоящей поездке пока не проверен.",
   "translations": {
-    "en": "While the “Nearby stops” list is open, its stops are shown on the map: they are filled with pink, and the map shows all of them around you. When the list is closed, the markers look as usual again.",
-    "pl": "Gdy lista „Najbliższe przystanki” jest otwarta, jej przystanki widać na mapie: są wypełnione na różowo, a mapa pokazuje je wszystkie wokół Ciebie. Po zamknięciu listy znaczniki znów wyglądają zwyczajnie.",
-    "uk": "Поки відкрито список «Найближчі зупинки», його зупинки видно на мапі: вони залиті рожевим, і мапа показує їх усі навколо вас. Коли список закрито, позначки знову звичайні."
+    "en": "The list of trip points is always shown in full, however many there are. Instead of “My location” it has an icon and the name of the favourite you are at, or the nearest address. On the map you are now an arrow without a circle: green when you are heading to your goal, red when you are going the wrong way, black when you stand still or there is no guidance. The arrow colour has not been checked on a real trip yet.",
+    "pl": "Lista punktów podróży jest zawsze widoczna w całości, niezależnie od ich liczby. Zamiast „Moja lokalizacja” zawiera ikonę i nazwę ulubionego miejsca, przy którym jesteś, albo najbliższy adres. Na mapie Twoje położenie pokazuje teraz strzałka bez okręgu: zielona, gdy zmierzasz do celu, czerwona, gdy w złą stronę, czarna, gdy stoisz lub nie ma prowadzenia. Koloru strzałki nie sprawdzono jeszcze w prawdziwej podróży.",
+    "uk": "Список пунктів поїздки видно повністю за будь-якої їх кількості. Замість «Моє місцезнаходження» в ньому стоїть значок і назва вибраного місця, якщо ви поруч із ним, або найближча адреса. Ваше місце на мапі тепер показує стрілка без кола: зелена, якщо ви прямуєте до цілі, червона, якщо не туди, чорна, якщо ви стоїте або супроводу немає. Колір стрілки в справжній поїздці ще не перевірено."
   },
-  "size": 24500863,
-  "sha256": "e62c967a94b1c565f557dc9af212ce76eb10b947967d3b73c3a26a6596271ab7",
-  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.91/Livi.apk"
+  "size": 24504960,
+  "sha256": "68bd31c2caade1335e43306a302b6b093e3413aaa8bcb9336652553ee5789f47",
+  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.92/Livi.apk"
 }
