@@ -1,13 +1,13 @@
 {
-  "versionCode": 94,
-  "versionName": "1.93",
-  "changes": "Компас стал точнее и быстрее. Направление считается от истинного севера, резкий поворот карта показывает почти сразу, а в неподвижной руке замечает и небольшие повороты. Красный конец стрелки на кнопке компаса всегда показывает на север; нажатие ставит север наверх, повторное возвращает поворот карты. При карте севером вверх ваша стрелка поворачивается вместе с телефоном. Если датчику мешает металл или нужна калибровка, кнопка получает жёлтую рамку, а Livi подсказывает, что сделать.",
+  "versionCode": 95,
+  "versionName": "1.94",
+  "changes": "Livi теперь показывает направление и на устройствах без магнитного датчика, например на планшете MEGA 1. Когда вы немного пройдёте или проедете, Livi узнаёт направление по GPS и дальше поворачивает стрелку и карту по гироскопу, в том числе на месте. Держите устройство верхним краем по ходу движения. Пока направление неизвестно, ваше место показывает точка, а не стрелка. На устройствах с компасом он работает как прежде. В настоящей поездке новый режим пока не проверен.",
   "translations": {
-    "en": "The compass is more accurate and faster. Directions are counted from true north, the map shows a quick turn almost at once, and in a still hand it notices small turns too. The red end of the needle on the compass button always points north; a tap puts north up, another tap brings the map rotation back. With north up, your arrow turns together with the phone. If metal disturbs the sensor or it needs calibration, the button gets a yellow frame and Livi tells you what to do.",
-    "pl": "Kompas jest dokładniejszy i szybszy. Kierunek jest liczony od północy geograficznej, szybki obrót widać na mapie niemal od razu, a w nieruchomej dłoni także małe obroty. Czerwony koniec igły na przycisku kompasu zawsze wskazuje północ; dotknięcie ustawia północ u góry, kolejne przywraca obracanie mapy. Przy północy u góry Twoja strzałka obraca się razem z telefonem. Jeśli czujnikowi przeszkadza metal lub potrzebna jest kalibracja, przycisk dostaje żółtą ramkę, a Livi podpowiada, co zrobić.",
-    "uk": "Компас став точнішим і швидшим. Напрямок рахується від істинної півночі, різкий поворот мапа показує майже одразу, а в нерухомій руці помічає й невеликі повороти. Червоний кінець стрілки на кнопці компаса завжди показує на північ; натискання ставить північ угору, повторне повертає обертання мапи. Коли північ угорі, ваша стрілка повертається разом із телефоном. Якщо датчику заважає метал або потрібне калібрування, кнопка отримує жовту рамку, а Livi підказує, що зробити."
+    "en": "Livi now shows the direction on devices without a magnetic sensor too, such as the MEGA 1 tablet. Once you walk or ride a little, Livi learns the direction from GPS and then turns the arrow and the map by the gyroscope, even when you stand still. Hold the device with its top edge in the direction of travel. While the direction is unknown, a dot shows your place instead of an arrow. On devices with a compass it works as before. The new mode has not been checked on a real trip yet.",
+    "pl": "Livi pokazuje teraz kierunek także na urządzeniach bez czujnika magnetycznego, na przykład na tablecie MEGA 1. Gdy przejdziesz lub przejedziesz kawałek, Livi poznaje kierunek z GPS, a potem obraca strzałkę i mapę według żyroskopu, również gdy stoisz. Trzymaj urządzenie górną krawędzią w kierunku ruchu. Dopóki kierunek jest nieznany, Twoje miejsce pokazuje kropka zamiast strzałki. Na urządzeniach z kompasem działa on jak dotąd. Nowego trybu nie sprawdzono jeszcze w prawdziwej podróży.",
+    "uk": "Livi тепер показує напрямок і на пристроях без магнітного датчика, наприклад на планшеті MEGA 1. Коли ви трохи пройдете або проїдете, Livi дізнається напрямок за GPS і далі повертає стрілку та мапу за гіроскопом, зокрема на місці. Тримайте пристрій верхнім краєм за напрямком руху. Поки напрямок невідомий, ваше місце показує точка, а не стрілка. На пристроях із компасом він працює як раніше. У справжній поїздці новий режим ще не перевірено."
   },
-  "size": 24504962,
-  "sha256": "036ee2e60ea7f5925851cb78a960292d41135266aaf36167c81bfd6e8d050ede",
-  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.93/Livi.apk"
+  "size": 24504959,
+  "sha256": "e366a27dd89e7149dd782bbd6920606db2bd5f940e551123d4f1370caf6bd56a",
+  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.94/Livi.apk"
 }
