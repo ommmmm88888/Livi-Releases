@@ -1,13 +1,13 @@
 {
-  "versionCode": 91,
-  "versionName": "1.90",
-  "changes": "В карточке транспорта появилась кнопка «Старт»: она сразу начинает сопровождение до выбранной остановки и дальше на этом рейсе. Короткое касание карты ставит фишку и открывает окно: адрес, путь от вас, ближайшие остановки, кнопки «Ехать сюда» и «Старт отсюда». Livi видимо отвечает на каждое касание. Окна на карте всегда видны целиком. Поездка от «Старт» до выхода целиком на телефоне пока не проверена.",
+  "versionCode": 92,
+  "versionName": "1.91",
+  "changes": "Пока открыт список «Ближайшие остановки», его остановки видны на карте: они залиты розовым, и карта показывает их все вокруг вас. Когда список закрыт, метки снова обычные.",
   "translations": {
-    "en": "The vehicle card has a new “Start” button: it starts guidance to the chosen stop and then along that trip. A short tap on the map drops a pin and opens a window with the address, the walk from you, the nearest stops and the buttons “Go here” and “Start here”. Livi visibly responds to every tap. Windows on the map are always fully visible. A whole trip from “Start” to getting off has not been checked on a phone yet.",
-    "pl": "Na karcie pojazdu jest nowy przycisk „Start”: od razu rozpoczyna prowadzenie do wybranego przystanku i dalej tym kursem. Krótkie dotknięcie mapy stawia znacznik i otwiera okno z adresem, drogą od Ciebie, najbliższymi przystankami oraz przyciskami „Jedź tutaj” i „Start stąd”. Livi widocznie reaguje na każde dotknięcie. Okna na mapie są zawsze widoczne w całości. Całego przejazdu od „Start” do wysiadania nie sprawdzono jeszcze na telefonie.",
-    "uk": "У картці транспорту з’явилася кнопка «Старт»: вона одразу починає супровід до вибраної зупинки й далі цим рейсом. Короткий дотик до мапи ставить мітку й відкриває вікно: адреса, шлях від вас, найближчі зупинки, кнопки «Їхати сюди» та «Старт звідси». Livi видимо відповідає на кожен дотик. Вікна на мапі завжди видно повністю. Поїздку від «Старт» до виходу повністю на телефоні ще не перевірено."
+    "en": "While the “Nearby stops” list is open, its stops are shown on the map: they are filled with pink, and the map shows all of them around you. When the list is closed, the markers look as usual again.",
+    "pl": "Gdy lista „Najbliższe przystanki” jest otwarta, jej przystanki widać na mapie: są wypełnione na różowo, a mapa pokazuje je wszystkie wokół Ciebie. Po zamknięciu listy znaczniki znów wyglądają zwyczajnie.",
+    "uk": "Поки відкрито список «Найближчі зупинки», його зупинки видно на мапі: вони залиті рожевим, і мапа показує їх усі навколо вас. Коли список закрито, позначки знову звичайні."
   },
-  "size": 24500866,
-  "sha256": "3aea61f595fa7e97d7a7caf447f9dc81f9872aea89a24f394a03f472bbd5b4b7",
-  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.90/Livi.apk"
+  "size": 24500863,
+  "sha256": "e62c967a94b1c565f557dc9af212ce76eb10b947967d3b73c3a26a6596271ab7",
+  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.91/Livi.apk"
 }
