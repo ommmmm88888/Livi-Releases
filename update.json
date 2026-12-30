@@ -1,13 +1,13 @@
 {
-  "versionCode": 90,
-  "versionName": "1.89",
-  "changes": "Номер линии везде стоит на силуэте транспорта в цвете его вида: синий автобус, фиолетовый трамвай, зелёный троллейбус, оранжевый поезд. Карта больше не тормозит, когда видны сразу все машины. Во время сопровождения карту теперь можно сдвинуть, она остаётся на месте, пока вы не нажмёте «Моё местоположение». Поездка проверена с имитацией GPS. Значок в плавающем окне на телефоне пока не проверен.",
+  "versionCode": 91,
+  "versionName": "1.90",
+  "changes": "В карточке транспорта появилась кнопка «Старт»: она сразу начинает сопровождение до выбранной остановки и дальше на этом рейсе. Короткое касание карты ставит фишку и открывает окно: адрес, путь от вас, ближайшие остановки, кнопки «Ехать сюда» и «Старт отсюда». Livi видимо отвечает на каждое касание. Окна на карте всегда видны целиком. Поездка от «Старт» до выхода целиком на телефоне пока не проверена.",
   "translations": {
-    "en": "Line numbers now stand on a vehicle silhouette in the colour of its kind everywhere: blue bus, purple tram, green trolleybus, orange train. The map no longer stutters when all vehicles are visible. You can move the map during a guided trip, and it stays there until you tap “My location”. Guidance was tested with simulated GPS. The badge in the floating window has not been checked on a phone yet.",
-    "pl": "Numer linii jest teraz wszędzie na sylwetce pojazdu w kolorze jego rodzaju: niebieski autobus, fioletowy tramwaj, zielony trolejbus, pomarańczowy pociąg. Mapa nie zacina się już, gdy widać wszystkie pojazdy. Podczas prowadzenia można przesunąć mapę i zostanie na miejscu, dopóki nie dotkniesz „Moja lokalizacja”. Prowadzenie sprawdzono z symulowanym GPS. Oznaczenia w pływającym oknie nie sprawdzono jeszcze na telefonie.",
-    "uk": "Номер лінії тепер усюди стоїть на силуеті транспорту в кольорі його виду: синій автобус, фіолетовий трамвай, зелений тролейбус, помаранчевий потяг. Карта більше не гальмує, коли видно одразу всі машини. Під час супроводу карту можна зсунути, і вона залишиться на місці, доки ви не натиснете «Моє місцезнаходження». Поїздку перевірено з імітацією GPS. Значок у плаваючому вікні на телефоні ще не перевірено."
+    "en": "The vehicle card has a new “Start” button: it starts guidance to the chosen stop and then along that trip. A short tap on the map drops a pin and opens a window with the address, the walk from you, the nearest stops and the buttons “Go here” and “Start here”. Livi visibly responds to every tap. Windows on the map are always fully visible. A whole trip from “Start” to getting off has not been checked on a phone yet.",
+    "pl": "Na karcie pojazdu jest nowy przycisk „Start”: od razu rozpoczyna prowadzenie do wybranego przystanku i dalej tym kursem. Krótkie dotknięcie mapy stawia znacznik i otwiera okno z adresem, drogą od Ciebie, najbliższymi przystankami oraz przyciskami „Jedź tutaj” i „Start stąd”. Livi widocznie reaguje na każde dotknięcie. Okna na mapie są zawsze widoczne w całości. Całego przejazdu od „Start” do wysiadania nie sprawdzono jeszcze na telefonie.",
+    "uk": "У картці транспорту з’явилася кнопка «Старт»: вона одразу починає супровід до вибраної зупинки й далі цим рейсом. Короткий дотик до мапи ставить мітку й відкриває вікно: адреса, шлях від вас, найближчі зупинки, кнопки «Їхати сюди» та «Старт звідси». Livi видимо відповідає на кожен дотик. Вікна на мапі завжди видно повністю. Поїздку від «Старт» до виходу повністю на телефоні ще не перевірено."
   },
-  "size": 24496648,
-  "sha256": "9b44197f96ccfb5bc01ad6bc3e8a2f083b75e2302e1062e91bea38c4840631fc",
-  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.89/Livi.apk"
+  "size": 24500866,
+  "sha256": "3aea61f595fa7e97d7a7caf447f9dc81f9872aea89a24f394a03f472bbd5b4b7",
+  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.90/Livi.apk"
 }
