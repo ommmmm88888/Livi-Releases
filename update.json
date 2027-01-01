@@ -1,13 +1,13 @@
 {
-  "versionCode": 97,
-  "versionName": "1.96",
-  "changes": "Если при построении маршрута ваше место сначала определилось неточно, Livi теперь сама перестраивает варианты от уточнённого места, когда оно оказывается дальше 50 м от начала маршрута. Выбранный вариант остаётся выбранным, если он ещё доступен. После «Старта» начало пешего пути тоже уточняется, поэтому ложного сигнала об отклонении из-за этого нет. Старт, выбранный вручную, не меняется.",
+  "versionCode": 98,
+  "versionName": "1.97",
+  "changes": "Пока вы выбираете вариант маршрута, карта больше не поворачивается вслед за устройством, и маршрут не уходит за край экрана. После «Старта» или отмены карта снова следует направлению. Если вы повернули карту сами, её угол сохраняется, пока вы не нажмёте «Старт» или «Моё местоположение».",
   "translations": {
-    "en": "If your position was inaccurate at first when you planned a route, Livi now finds the options again from the corrected place once it is more than 50 m from the start of the route. Your chosen option stays chosen if it is still available. After you tap Start, the beginning of the walk is corrected too, so this no longer causes a false alert about leaving the route. A start you picked by hand does not change.",
-    "pl": "Jeśli przy planowaniu trasy Twoje położenie było najpierw niedokładne, Livi sama wyznacza teraz warianty od poprawionego miejsca, gdy jest ono dalej niż 50 m od początku trasy. Wybrany wariant pozostaje wybrany, jeśli jest nadal dostępny. Po rozpoczęciu podróży początek drogi pieszej też jest poprawiany, więc nie powoduje to już fałszywego sygnału o zejściu z trasy. Start wybrany ręcznie się nie zmienia.",
-    "uk": "Якщо під час побудови маршруту ваше місце спершу визначилося неточно, Livi тепер сама перебудовує варіанти від уточненого місця, коли воно виявляється далі ніж за 50 м від початку маршруту. Вибраний варіант залишається вибраним, якщо він ще доступний. Після «Старту» початок пішого шляху теж уточнюється, тому хибного сигналу про відхилення через це немає. Старт, вибраний вручну, не змінюється."
+    "en": "While you are choosing a route, the map no longer turns with the device, so the route does not slide off the screen. After you tap Start or cancel, the map follows your direction again. If you turned the map yourself, it keeps that angle until you tap Start or My location.",
+    "pl": "Gdy wybierasz wariant trasy, mapa nie obraca się już razem z urządzeniem, więc trasa nie ucieka poza ekran. Po rozpoczęciu podróży lub anulowaniu mapa znów podąża za kierunkiem. Jeśli mapa została obrócona ręcznie, zachowuje ten kąt do rozpoczęcia podróży lub naciśnięcia „Moja lokalizacja”.",
+    "uk": "Поки ви вибираєте варіант маршруту, мапа більше не повертається вслід за пристроєм, і маршрут не виходить за край екрана. Після «Старту» або скасування мапа знову йде за напрямком. Якщо ви повернули мапу самі, її кут зберігається, доки ви не натиснете «Старт» або «Моє місцезнаходження»."
   },
-  "size": 24509056,
-  "sha256": "b86db73b15b767000ebd523c9e7500457b738af522349e25aaaa6709b8cc82e6",
-  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.96/Livi.apk"
+  "size": 24509055,
+  "sha256": "2ce01c7e006f0871ac89f56f6d645b3d9b6aafac623f62945f9494430ea9b01f",
+  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.97/Livi.apk"
 }
