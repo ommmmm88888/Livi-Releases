@@ -1,13 +1,13 @@
 {
-  "versionCode": 95,
-  "versionName": "1.94",
-  "changes": "Livi теперь показывает направление и на устройствах без магнитного датчика, например на планшете MEGA 1. Когда вы немного пройдёте или проедете, Livi узнаёт направление по GPS и дальше поворачивает стрелку и карту по гироскопу, в том числе на месте. Держите устройство верхним краем по ходу движения. Пока направление неизвестно, ваше место показывает точка, а не стрелка. На устройствах с компасом он работает как прежде. В настоящей поездке новый режим пока не проверен.",
+  "versionCode": 96,
+  "versionName": "1.95",
+  "changes": "Сигнал «Ошибка пользователя» об отклонении от пешего пути больше не повторяется раз за разом, когда GPS показывает место неточно и оно скачет. Теперь во время одной поездки он звучит не чаще раза в три минуты. Сигналы о пропущенной остановке и раннем выходе работают как прежде.",
   "translations": {
-    "en": "Livi now shows the direction on devices without a magnetic sensor too, such as the MEGA 1 tablet. Once you walk or ride a little, Livi learns the direction from GPS and then turns the arrow and the map by the gyroscope, even when you stand still. Hold the device with its top edge in the direction of travel. While the direction is unknown, a dot shows your place instead of an arrow. On devices with a compass it works as before. The new mode has not been checked on a real trip yet.",
-    "pl": "Livi pokazuje teraz kierunek także na urządzeniach bez czujnika magnetycznego, na przykład na tablecie MEGA 1. Gdy przejdziesz lub przejedziesz kawałek, Livi poznaje kierunek z GPS, a potem obraca strzałkę i mapę według żyroskopu, również gdy stoisz. Trzymaj urządzenie górną krawędzią w kierunku ruchu. Dopóki kierunek jest nieznany, Twoje miejsce pokazuje kropka zamiast strzałki. Na urządzeniach z kompasem działa on jak dotąd. Nowego trybu nie sprawdzono jeszcze w prawdziwej podróży.",
-    "uk": "Livi тепер показує напрямок і на пристроях без магнітного датчика, наприклад на планшеті MEGA 1. Коли ви трохи пройдете або проїдете, Livi дізнається напрямок за GPS і далі повертає стрілку та мапу за гіроскопом, зокрема на місці. Тримайте пристрій верхнім краєм за напрямком руху. Поки напрямок невідомий, ваше місце показує точка, а не стрілка. На пристроях із компасом він працює як раніше. У справжній поїздці новий режим ще не перевірено."
+    "en": "The “Check your route” alert about leaving the walking route no longer repeats over and over when GPS is inaccurate and your position jumps. It now sounds at most once every three minutes during a trip. Alerts about a missed stop and getting off early work as before.",
+    "pl": "Sygnał „Sprawdź trasę” o zejściu z trasy pieszej nie powtarza się już raz za razem, gdy GPS jest niedokładny i położenie skacze. Teraz podczas jednej podróży rozlega się nie częściej niż raz na trzy minuty. Sygnały o przegapionym przystanku i zbyt wczesnym wyjściu działają jak dotąd.",
+    "uk": "Сигнал «Помилка користувача» про відхилення від пішого шляху більше не повторюється раз за разом, коли GPS показує місце неточно і воно стрибає. Тепер протягом однієї поїздки він лунає не частіше, ніж раз на три хвилини. Сигнали про пропущену зупинку та ранній вихід працюють як раніше."
   },
-  "size": 24504959,
-  "sha256": "e366a27dd89e7149dd782bbd6920606db2bd5f940e551123d4f1370caf6bd56a",
-  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.94/Livi.apk"
+  "size": 24509055,
+  "sha256": "14af9cdf089097ce558d95a85f7d5a0c41dc9d40ed2a994c2459a7ce8e815930",
+  "url": "https://github.com/ommmmm88888/Livi-Releases/releases/download/v1.95/Livi.apk"
 }
